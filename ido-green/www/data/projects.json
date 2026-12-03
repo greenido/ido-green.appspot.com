@@ -87,8 +87,9 @@
       "description": "Check real-time webcams and snow chains requirements on Interstate 80 heading to Lake Tahoe.",
       "icon": "🚙",
       "category": "fitness",
-      "url": "https://hwy80.vercel.app/",
+      "url": "https://greenido.github.io/road2tahoe/",
       "cta": "Launch App",
+      "repo": "greenido/road2tahoe",
       "tags": [
         "weather",
         "driving",

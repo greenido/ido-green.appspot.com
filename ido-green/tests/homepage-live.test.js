@@ -221,8 +221,8 @@ describe('peek', () => {
       sandbox: document.querySelector('.peek-frame').getAttribute('sandbox')
     }));
     expect(opened.title).toBe('Road Conditions');
-    expect(opened.src).toBe('https://hwy80.vercel.app/');
-    expect(opened.external).toBe('https://hwy80.vercel.app/');
+    expect(opened.src).toBe('https://greenido.github.io/road2tahoe/');
+    expect(opened.external).toBe('https://greenido.github.io/road2tahoe/');
     expect(opened.sandbox).toContain('allow-scripts');
 
     await p.keyboard.press('Escape');
