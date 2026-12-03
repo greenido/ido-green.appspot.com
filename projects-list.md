@@ -4,7 +4,7 @@
 - 🌦️ [Weather 4 Bike](https://greenido.github.io/weather-4-bike/)
 - ⛰️ [Everesting Tool](https://everesting-tool.vercel.app/)
 - 🚴‍♂️ [Strava Segment Explorer](https://v0-strava-segment-website.vercel.app/)
-- 🚙 [Road Conditions](https://hwy80.vercel.app/)
+- 🚙 [Road Conditions](https://greenido.github.io/road2tahoe/)
 - ❄️ [PowderCast](https://greenido.github.io/PowderCast/)
 - 💪🏼 [Pull-Ups Game](https://ido-green.appspot.com/pull-ups/pull-ups-game.html)
 - 🏋️ [Murph Challenge](https://greenido.github.io/MurphChallenge/)
