@@ -261,6 +261,22 @@
       "peek": true
     },
     {
+      "id": "cmmc",
+      "title": "CMMC Readiness Calculator",
+      "description": "Instant CMMC (Cybersecurity Maturity Model Certification) readiness assessment in a single-page web app.",
+      "icon": "🛡️",
+      "category": "devops",
+      "url": "https://greenido.github.io/cmmc-calculator-v2/",
+      "cta": "Open App",
+      "repo": "greenido/cmmc-calculator-v2",
+      "tags": [
+        "security",
+        "compliance",
+        "cmmc",
+        "pwa"
+      ]
+    },
+    {
       "id": "wacrawl",
       "title": "WaCrawl Dashboard",
       "description": "Local WhatsApp analytics for the WaCrawl archive: charts, search, media, and conversation insights — all on your machine.",
@@ -290,6 +306,38 @@
         "cli",
         "messaging",
         "dashboard"
+      ]
+    },
+    {
+      "id": "multi-llm",
+      "title": "Multi-LLM at Once",
+      "description": "Send one prompt to several LLMs side by side and see which one gives the best answer.",
+      "icon": "🤖",
+      "category": "productivity",
+      "url": "https://github.com/greenido/multi-LLM-at-once",
+      "cta": "View GitHub",
+      "repo": "greenido/multi-LLM-at-once",
+      "tags": [
+        "ai",
+        "llm",
+        "ollama",
+        "compare"
+      ]
+    },
+    {
+      "id": "release-relay",
+      "title": "Release Relay",
+      "description": "CLI and GitHub Action that turns a repo's history into executive-ready release notes and posts them to Slack, Discord, or Notion.",
+      "icon": "🚀",
+      "category": "productivity",
+      "url": "https://github.com/greenido/-Release-Relay",
+      "cta": "View GitHub",
+      "repo": "greenido/-Release-Relay",
+      "tags": [
+        "release-notes",
+        "github-action",
+        "cli",
+        "slack"
       ]
     },
     {
