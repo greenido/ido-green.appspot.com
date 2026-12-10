@@ -282,8 +282,8 @@
       "description": "Local operator console for wacli: monitor incoming WhatsApp messages, search history, and send, schedule, or reply with safety guardrails.",
       "icon": "📲",
       "category": "productivity",
-      "url": "https://github.com/greenido/wacli-ui",
-      "cta": "View GitHub",
+      "url": "https://www.npmjs.com/package/wacli-mission-control",
+      "cta": "View on npm",
       "repo": "greenido/wacli-ui",
       "tags": [
         "whatsapp",
