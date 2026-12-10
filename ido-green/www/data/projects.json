@@ -277,6 +277,22 @@
       ]
     },
     {
+      "id": "wacli-ui",
+      "title": "wacli UI",
+      "description": "Local operator console for wacli: monitor incoming WhatsApp messages, search history, and send, schedule, or reply with safety guardrails.",
+      "icon": "📲",
+      "category": "productivity",
+      "url": "https://github.com/greenido/wacli-ui",
+      "cta": "View GitHub",
+      "repo": "greenido/wacli-ui",
+      "tags": [
+        "whatsapp",
+        "cli",
+        "messaging",
+        "dashboard"
+      ]
+    },
+    {
       "id": "slack2notion",
       "title": "Slack to Notion EOD",
       "description": "Automate team logs by parsing daily status entries from Slack straight into a database in Notion.",
