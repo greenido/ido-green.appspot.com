@@ -162,10 +162,16 @@ describe('live card data', () => {
 describe('surprise me', () => {
   jest.setTimeout(30000);
 
+  // Click the button through the DOM, not with the mouse. Each pick
+  // smooth-scrolls the page to the chosen card, so a mouse click aimed at the
+  // button's last known position can land on whatever scrolled under it, the
+  // handler never runs, and the test fails at random.
+  const clickSurprise = p => p.$eval('#surprise-btn', btn => btn.click());
+
   it('clears filters, picks a card, highlights it and names it', async () => {
     const p = await openPage();
     await p.type('#project-search-input', 'skiing');
-    await p.click('#surprise-btn');
+    await clickSurprise(p);
 
     const state = await p.evaluate(() => ({
       search: document.getElementById('project-search-input').value,
@@ -186,7 +192,7 @@ describe('surprise me', () => {
     const p = await openPage();
     const picks = [];
     for (let i = 0; i < 8; i++) {
-      await p.click('#surprise-btn');
+      await clickSurprise(p);
       picks.push(await p.$eval('.project-card.is-surprise', c => c.id));
     }
     picks.slice(1).forEach((id, i) => expect(id).not.toBe(picks[i]));
