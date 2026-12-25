@@ -7,7 +7,7 @@ const path = require('path');
 
 const BASE = process.env.BASE_URL || 'http://localhost:8080';
 const WWW = path.join(__dirname, '..', 'www');
-const PAGES = ['/', '/contact.html', '/startups.html', '/404.html'];
+const PAGES = ['/', '/contact.html', '/startups.html', '/RoadShow.html', '/404.html'];
 
 async function hermeticPage() {
   const p = await browser.newPage();

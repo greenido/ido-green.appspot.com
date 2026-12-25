@@ -15,7 +15,7 @@ My projects, demos and other fun stuff
 - **Tests**: Jest + Puppeteer smoke tests against a local static server, run on
   every push and PR by [GitHub Actions](https://github.com/greenido/ido-green.appspot.com/actions)
   (`.github/workflows/tests.yml`).
-- The older demos under `www/` (RoadShow, bots, clock, pull-ups, ...) keep
+- The older demos under `www/` (clock, pull-ups, ...) keep
   their own libraries (Bootstrap, jQuery, Font Awesome) and are left as they were.
 
 ## Layout 🗂️
