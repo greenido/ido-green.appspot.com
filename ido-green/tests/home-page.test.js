@@ -16,7 +16,7 @@ describe('main-page', () => {
 
   it('should render the hero heading', async () => {
     const heading = await page.$eval('.hero-title', el => el.textContent.trim());
-    expect(heading).toContain('Building the Future');
+    expect(heading).toContain('Forever Curious');
   });
 
   it('should list project cards', async () => {

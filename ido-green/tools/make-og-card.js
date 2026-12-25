@@ -11,7 +11,7 @@ const puppeteer = require(path.join(__dirname, '..', 'tests', 'node_modules', 'p
 
 const NAME = 'Ido Green';
 const TITLE = 'Co-founder &amp; CTO at Espresso Labs';
-const BLURB = 'Building the future with tech &amp; AI';
+const BLURB = 'Forever curious, always building';
 const FOOTER = 'Netflix &middot; Meta &middot; JFrog &middot; Google &middot; Yahoo! Pipes';
 
 const OUT = path.join(__dirname, '..', 'www', 'img', 'og-card.jpg');
