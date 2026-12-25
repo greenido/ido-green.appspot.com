@@ -46,6 +46,18 @@ describe('served assets', () => {
     expect(broken).toEqual([]);
   });
 
+  it('gives every manifest icon a PNG of the size it declares', () => {
+    // Chrome skips an icon that is missing or not the declared size, silently.
+    const { icons } = JSON.parse(fs.readFileSync(path.join(WWW, 'manifest.json'), 'utf8'));
+    const wrong = icons.filter(({ src, sizes }) => {
+      const file = path.join(WWW, src);
+      if (!fs.existsSync(file)) return true;
+      const png = fs.readFileSync(file); // width and height sit at bytes 16 and 20
+      return `${png.readUInt32BE(16)}x${png.readUInt32BE(20)}` !== sizes;
+    });
+    expect(wrong).toEqual([]);
+  });
+
   it('keeps every ?v= asset stamp matching the file it points at', () => {
     // app.yaml caches /css/ and /js/ for seven days, so an unversioned URL
     // cannot be updated by a deploy - and because the edge keys on

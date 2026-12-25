@@ -1,423 +1,291 @@
-<!doctype html>
-<!--[if lt IE 7]>
-<html class="no-js lt-ie9 lt-ie8 lt-ie7" lang="en">
-  <![endif]-->
-<!--[if IE 7]>
-  <html class="no-js lt-ie9 lt-ie8" lang="en">
-    <![endif]-->
-<!--[if IE 8]>
-    <html class="no-js lt-ie9" lang="en">
-      <![endif]-->
-<!--[if gt IE 8]>
-      <!-->
-<html class="no-js" lang="en">
-<!--<![endif]-->
-
+<!DOCTYPE html>
+<html lang="en">
 <head>
     <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
-    <title>Ido Green - Projects (2011-2016)</title>
-    <meta name="description" content="Ido Green projets and presentations from Conferances, Talks, GTUGs, GDD etc'">
-    <meta name="author" content="Ido Green | greenido.wordpress.com | @greenido">
-    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    
+    <title>Ido Green - Talks &amp; Presentations</title>
+    <meta name="description" content="Keynotes, conference talks, slides and videos by Ido Green on engineering culture, DevOps, the web and startups.">
+    <meta name="author" content="Ido Green | @greenido">
+    <link rel="canonical" href="https://ido-green.appspot.com/RoadShow.html" />
 
-    <meta name="theme-color" content="#33076B">
+    <!-- Open Graph / Twitter -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Ido Green">
+    <meta property="og:url" content="https://ido-green.appspot.com/RoadShow.html">
+    <meta property="og:title" content="Ido Green - Talks &amp; Presentations">
+    <meta property="og:description" content="Keynotes, conference talks, slides and videos by Ido Green on engineering culture, DevOps, the web and startups.">
+    <meta property="og:image" content="https://ido-green.appspot.com/img/og-card.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Ido Green - Co-founder &amp; CTO at Espresso Labs">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@greenido">
+    <meta name="twitter:creator" content="@greenido">
+
+    <!-- Fonts: loaded directly so they are not chained behind main.css -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap">
+
+    <!-- Design System Styling -->
+    <link href="css/main.css?v=bd628477" rel="stylesheet">
+    
+    <!-- Chrome on Android theme -->
+    <meta name="theme-color" content="#121429">
     <link rel="icon" sizes="192x192" href="img/pre-logo.png">
-
-    <link rel="stylesheet" href="css/bootstrap.min.css?v=b2134fa4">
-    <link rel="stylesheet" href="css/bootstrap-responsive.min.css?v=c23734c1">
-    <link rel="stylesheet" href="css/rssfeed.css?v=16da2411">
-    <link rel="stylesheet" href="css/style.css?v=45ae8aba">
-    <link rel="stylesheet" href="css/tipTip.css?v=24112ea5">
+    
     <style>
-        h4 {
-            font-size: 18px;
-            padding-top: 1em;
-            padding-bottom: .2em;
-            padding-left: 1em;
+        .talks-hero {
+            padding-top: calc(70px + var(--spacing-xl));
+            padding-bottom: var(--spacing-md);
+            text-align: center;
         }
-
-        p.text-justify {
-            padding-left: 1em;
+        .talks-section {
+            padding-top: var(--spacing-md);
+            padding-bottom: var(--spacing-lg);
         }
-
-        .row-imgs {
-            background: #ddddddc9;
-            padding: 3em;
-            width: 40%;
-            margin-left: 25%;
+        .talk-cta {
+            margin-top: auto;
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--accent-primary);
+        }
+        /* Columns, not grid: the cards vary a lot in height and grid rows leave holes. */
+        .talk-groups {
+            column-gap: var(--spacing-md);
+        }
+        .talk-groups > .glass-card {
+            break-inside: avoid;
+            margin-bottom: var(--spacing-md);
+        }
+        @media (min-width: 900px) {
+            .talk-groups {
+                columns: 2;
+            }
+        }
+        .talk-group-title {
+            font-size: 1.15rem;
+        }
+        .talk-list {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+        .talk-list li {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: var(--spacing-sm);
+            padding: 0.5rem 0;
+            border-top: 1px solid var(--card-border);
+        }
+        .talk-when {
+            flex: 0 0 auto;
+            font-size: 0.85rem;
+            color: var(--text-muted);
         }
     </style>
-    <link rel="shortcut icon" href="imgs/favicon.ico">
-    <link rel="apple-touch-icon" href="imgs/apple-touch-57x57.png">
-    <link rel="apple-touch-icon" sizes="72x72" href="imgs/apple-touch-72x72.png">
-    <link rel="apple-touch-icon" sizes="114x114" href="imgs/apple-touch-114x114.png">
-
-    <script src="js/libs/modernizr-2.5.3-respond-1.1.0.min.js?v=8d6d323d"></script>
 </head>
 
-<body>
-    <div class="navbar navbar-fixed-top">
-        <div class="navbar-inner">
-            <div class="container">
-                <a class="btn btn-navbar" data-toggle="collapse" data-target=".nav-collapse">
-                    <span class="icon-bar"></span>
-                    <span class="icon-bar"></span>
-                    <span class="icon-bar"></span>
-                </a>
-                <a class="brand" href="#">
-                    <span class="coolFont">Ido's Hack Space (2011-2016)</span>
-                </a>
-                <div class="nav-collapse">
-                    <ul class="nav">
-                        <li class="active">
-                            <a href="#">Home</a>
-                        </li>
-                        <li>
-                            <a href="#mark-done">Presentations</a>
-                        </li>
-                        <li>
-                            <a href="#codehacking">Code</a>
-                        </li>
-                        <li>
-                            <a href="#news">News</a>
-                        </li>
+<body id="page-top">
 
-                        <ul class="nav pull-right">
+    <!-- Navigation -->
+    <nav class="navbar" id="main-nav">
+        <div class="container">
+            <a class="navbar-brand" href="index.html#page-top">
+                Ido <span>Green</span>
+            </a>
+            
+            <button class="navbar-toggle" aria-expanded="false" aria-label="Toggle navigation" id="nav-toggle-btn">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <line x1="3" y1="18" x2="21" y2="18"></line>
+                </svg>
+            </button>
+            
+            <ul class="navbar-menu" id="nav-menu-list">
+                <li><a href="index.html#portfolio">Code</a></li>
+                <li><a href="index.html#talks" class="active">Talks</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#book">Book</a></li>
+                <li><a href="startups.html">Startups</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="index.html#writing">Blog</a></li>
+            </ul>
+        </div>
+    </nav>
 
-                            <li class="divider-vertical"></li>
-                            <li class="dropdown">
-                                <a href="#" class="dropdown-toggle" data-toggle="dropdown">
-                                    Other Stuff
-                                    <b class="caret"></b>
-                                </a>
-                                <ul class="dropdown-menu">
-                                    <li>
-                                        <a href="http://about.me/greenido" target="_blank">About</a>
-                                    </li>
-                                    <li>
-                                        <a href="https://twitter.com/#!/greenido" target="_blank">@greenido</a>
-                                    </li>
-                                    <li class="divider"></li>
-                                    <li class="nav-header">Posts & Code</li>
-                                    <li>
-                                        <a href="https://github.com/greenido" target="_blank">GitHub</a>
-                                    </li>
-                                    <li>
-                                        <a href="http://greenido.wordpress.com/" target="_blank">My blog</a>
-                                    </li>
-                                </ul>
-                            </li>
-                        </ul>
+    <!-- Header Hero -->
+    <header class="talks-hero">
+        <div class="container">
+            <h1>Talks &amp; Presentations</h1>
+            <p>Keynotes, conference talks and video series on engineering culture, DevOps, the web and building startups.</p>
+            <div class="talks-links">
+                <a href="contact.html" class="btn-modern primary" id="talks-invite">Invite me to speak</a>
+                <a href="https://www.slideshare.net/greenido/presentations" target="_blank" rel="noopener" class="btn-modern secondary">All slides on SlideShare</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Highlights -->
+    <section class="talks-section">
+        <div class="container">
+            <h2>Highlights</h2>
+            <div class="post-grid">
+                <a class="glass-card post-card" href="https://www.slideshare.net/slideshow/9-2024/271977566" target="_blank" rel="noopener">
+                    <div class="post-body">
+                        <span class="post-date">Sep 2024 &middot; Lecture</span>
+                        <h3 class="post-title">From Imagination to Reality</h3>
+                        <p class="post-excerpt">A talk for students at the Kfar HaNasi preparatory program: an Ironman as the model for setting goals, building persistence and starting companies. In Hebrew.</p>
+                        <span class="talk-cta">View slides</span>
+                    </div>
+                </a>
+                <a class="glass-card post-card" href="https://www.slideshare.net/slideshow/how-to-get-things-done-lessons-from-yahoo-google-netflix-and-meta/256718820" target="_blank" rel="noopener">
+                    <div class="post-body">
+                        <span class="post-date">2023 &middot; Slides</span>
+                        <h3 class="post-title">How to Get Things Done</h3>
+                        <p class="post-excerpt">Lessons from Yahoo, Google, Netflix and Meta on culture, clear goals, data-driven decisions and teams that ship.</p>
+                        <span class="talk-cta">View slides</span>
+                    </div>
+                </a>
+                <a class="glass-card post-card" href="https://www.slideshare.net/slideshow/data-driven-devops-technologies-swampup-2019-keynote/154104916" target="_blank" rel="noopener">
+                    <div class="post-body">
+                        <span class="post-date">2019 &middot; Keynote</span>
+                        <h3 class="post-title">Data Driven DevOps</h3>
+                        <p class="post-excerpt">My swampUP 2019 keynote on where DevOps was heading: Kubernetes, cloud native, hybrid cloud and security, hype against real adoption.</p>
+                        <span class="talk-cta">View slides</span>
+                    </div>
+                </a>
+                <a class="glass-card post-card" href="https://www.slideshare.net/slideshow/open-source-devops-market-trends-open-core-summit/173750788" target="_blank" rel="noopener">
+                    <div class="post-body">
+                        <span class="post-date">2019 &middot; Conference talk</span>
+                        <h3 class="post-title">Open Source &amp; DevOps Market Trends</h3>
+                        <p class="post-excerpt">From Open Core Summit: what JFrog learned from running open source programs, and the trends shaping DevOps.</p>
+                        <span class="talk-cta">View slides</span>
+                    </div>
+                </a>
+                <a class="glass-card post-card" href="https://www.youtube.com/playlist?list=PLOU2XLYxmsILvfJcIASBDbgfxloFz_XsU" target="_blank" rel="noopener">
+                    <div class="post-body">
+                        <span class="post-date">Nov 2017 &middot; Video series</span>
+                        <h3 class="post-title">Actions on Google: Best Practices</h3>
+                        <p class="post-excerpt">Short videos on building for the Google Assistant: passing review, designing a voice UI and using your own server.</p>
+                        <span class="talk-cta">Watch on YouTube</span>
+                    </div>
+                </a>
+                <a class="glass-card post-card" href="https://www.youtube.com/watch?v=52QvVC5IeD0&amp;list=PLOU2XLYxmsIJ6j7lT1xoqANWEJd-YbZqI" target="_blank" rel="noopener">
+                    <div class="post-body">
+                        <span class="post-date">Video series</span>
+                        <h3 class="post-title">Web Monetization</h3>
+                        <p class="post-excerpt">A YouTube series on making money from your site or app.</p>
+                        <span class="talk-cta">Watch on YouTube</span>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Everything else, grouped by topic and newest first -->
+    <section class="talks-section">
+        <div class="container">
+            <h2>More talks</h2>
+            <div class="talk-groups">
+                <div class="glass-card">
+                    <h3 class="talk-group-title">DevOps, crypto &amp; startups</h3>
+                    <ul class="talk-list">
+                        <li><a href="https://www.slideshare.net/slideshow/crypto-101-and-a-bit-more-sep2022/253100226" target="_blank" rel="noopener">Crypto 101 and a Bit More</a> <span class="talk-when">Sep 2022</span></li>
+                        <li><a href="https://www.slideshare.net/slideshow/the-future-of-continuous-software-updates-is-here/226239681" target="_blank" rel="noopener">The Future of Continuous Software Updates Is Here</a> <span class="talk-when">Jan 2020</span></li>
+                        <li><a href="https://www.slideshare.net/slideshow/devops-as-a-competitive-advantage/171664616" target="_blank" rel="noopener">DevOps as a Competitive Advantage</a> <span class="talk-when">2019</span></li>
+                        <li><a href="https://www.slideshare.net/greenido/google-innovation-101" target="_blank" rel="noopener">Google's 5 Principles of Innovation</a> <span class="talk-when">May 2016</span></li>
                     </ul>
                 </div>
-                <!--/.nav-collapse -->
-            </div>
-        </div>
-    </div>
-
-    <div class="container">
-
-        <!-- Main hero unit for a primary marketing message or call to action -->
-        <div class="hero-unit">
-            <h1>Ido's Projects (2011-2016)</h1>
-            <br />
-            <div class="row text-center">
-                <div class="col-md-4">
-                    <a href="http://www.slideshare.net/greenido/mobile-site-for-mobile-world" class="tips" title="Mobile Site For Mobile World - How to design and code your next web app/site"
-                        target="_blank">
-                        <span class="fa-stack fa-4x">
-                            <i class="fa fa-circle fa-stack-2x text-primary"></i>
-                            <i class="fa fa-mobile fa-stack-1x fa-inverse"></i>
-                        </span>
-                        <h4 class="service-heading">Mobile Site For Mobile World - (March 2015)</h4>
-                    </a>
-                    <p class="text-justify">
-                        Mobile Site For Mobile World - How to design and code your next site and/or web app. What are the important things to focus
-                        on.
-                    </p>
-
+                <div class="glass-card">
+                    <h3 class="talk-group-title">Google Assistant</h3>
+                    <ul class="talk-list">
+                        <li><a href="https://www.slideshare.net/greenido/create-an-amazing-apps-for-the-google-assistant" target="_blank" rel="noopener">Create Amazing Apps for the Google Assistant</a> <span class="talk-when">Jan 2018</span></li>
+                        <li><a href="https://www.slideshare.net/greenido/vui-design" target="_blank" rel="noopener">Voice UI Design</a> <span class="talk-when">Nov 2017</span></li>
+                        <li><a href="https://www.slideshare.net/slideshow/actions-on-google-gdd-europe/79381363" target="_blank" rel="noopener">Actions on Google at GDD Europe</a> <span class="talk-when">Sep 2017</span></li>
+                        <li><a href="https://www.slideshare.net/greenido/actions-on-google-how-why" target="_blank" rel="noopener">Actions on Google: How? Why?</a> <span class="talk-when">Jul 2017</span></li>
+                        <li><a href="https://greenido.wordpress.com/2017/09/22/how-to-build-a-google-assistant-app/" target="_blank" rel="noopener">Your First Assistant App (tutorial)</a> <span class="talk-when">Jun 2017</span></li>
+                        <li><a href="https://greenido.wordpress.com/2017/09/29/create-a-google-assistant-that-use-your-server/" target="_blank" rel="noopener">An Assistant App With a Webhook (tutorial)</a> <span class="talk-when">Jun 2017</span></li>
+                    </ul>
                 </div>
-                <div class="col-md-4">
-                    <a href="http://www.slideshare.net/greenido/google-cloud-scale-with-a-smile-dec-2014" class="tips" title="All the cool and NEW stuff around Google cloud platform (Dec 2014)"
-                        target="_blank">
-                        <span class="fa-stack fa-4x">
-                            <i class="fa fa-circle fa-stack-2x text-primary"></i>
-                            <i class="fa fa-cloud fa-stack-1x fa-inverse"></i>
-                        </span>
-                        <h4 class="service-heading">Google Cloud - Scale With A Smile - (Dec 2014)</h4>
-                    </a>
-                    <p class="text-justify">
-                        All the cool stuff around Google cloud platform. High level overview on all the benefits.
-                        <br />
-                        <b>Psst...</b> Here is a
-                        <b>full</b> tutorial on
-                        <a href="http://ido-green.appspot.com/CloudEndpoints/CloudEndpointsWebBlogPost.html" target="_blank">
-                            Cloud Endpoints</a>
-                    </p>
+                <div class="glass-card">
+                    <h3 class="talk-group-title">Google Cloud</h3>
+                    <ul class="talk-list">
+                        <li><a href="https://www.slideshare.net/greenido/google-cloud-scale-with-a-smile-dec-2014" target="_blank" rel="noopener">Google Cloud: Scale With a Smile</a> <span class="talk-when">Dec 2014</span></li>
+                        <li><a href="https://www.slideshare.net/greenido/google-platform-overview-april-2014" target="_blank" rel="noopener">Google APIs, Services and Platform Update</a> <span class="talk-when">Apr 2014</span></li>
+                        <li><a href="https://www.slideshare.net/greenido/idos-paris-google-cloud-storage-backup-and-archive" target="_blank" rel="noopener">Google Cloud Storage Backup and Archive</a> <span class="talk-when">Feb 2014</span></li>
+                        <li><a href="CloudEndpoints/CloudEndpointsWebBlogPost.html">Modern Web Apps With Cloud Endpoints, from Google I/O (article)</a> <span class="talk-when">Jul 2012</span></li>
+                    </ul>
                 </div>
-                <div class="col-md-4">
-                    <a href="http://www.slideshare.net/greenido/search-friendly-mobile-sites" class="tips" title="It's a world that becoming mobile really fast. These slides focus on How you can build friendly mobile sites, and what type of advice and resources are best (Nov 2014)"
-                        target="_blank">
-                        <span class="fa-stack fa-4x">
-                            <i class="fa fa-circle fa-stack-2x text-primary"></i>
-                            <i class="fa fa-search fa-stack-1x fa-inverse"></i>
-                        </span>
-                        <h4 class="service-heading">Search friendly mobile sites (Nov 2014)</h4>
-                    </a>
-                    <p class="text-justify">
-                        It's a world that becoming mobile really fast. These slides focus on How you can build friendly mobile sites, and what type
-                        of advice and resources are best.
-                    </p>
-
+                <div class="glass-card">
+                    <h3 class="talk-group-title">Web &amp; mobile</h3>
+                    <ul class="talk-list">
+                        <li><a href="https://www.slideshare.net/greenido/progressive-web-apps-for-startups" target="_blank" rel="noopener">Progressive Web Apps for Startups</a> <span class="talk-when">Nov 2016</span></li>
+                        <li><a href="https://www.slideshare.net/greenido/amp-overview-yglf-2016" target="_blank" rel="noopener">An Overview of Accelerated Mobile Pages (AMP)</a> <span class="talk-when">Jun 2016</span></li>
+                        <li><a href="https://www.slideshare.net/greenido/building-a-progressive-web-app" target="_blank" rel="noopener">Building a Progressive Web App</a> <span class="talk-when">Mar 2016</span></li>
+                        <li><a href="https://www.slideshare.net/greenido/how-to-make-more-money-on-the-web" target="_blank" rel="noopener">How to Make (More) Money on the Web</a> <span class="talk-when">Feb 2016</span></li>
+                        <li><a href="https://www.slideshare.net/greenido/mobile-site-for-mobile-world" target="_blank" rel="noopener">Mobile Site for a Mobile World</a> <span class="talk-when">Mar 2015</span></li>
+                        <li><a href="https://www.slideshare.net/greenido/search-friendly-mobile-sites" target="_blank" rel="noopener">Search Friendly Mobile Sites</a> <span class="talk-when">Nov 2014</span></li>
+                        <li><a href="https://www.slideshare.net/greenido/maximizing-your-roi-on-the-mobile-web" target="_blank" rel="noopener">Maximizing Your ROI on the Mobile Web</a> <span class="talk-when">Nov 2014</span></li>
+                        <li><a href="https://greenido.wordpress.com/2014/10/05/web-fundamental-update/" target="_blank" rel="noopener">Web Fundamentals Update for Developers</a> <span class="talk-when">Oct 2014</span></li>
+                        <li><a href="https://www.oreilly.com/pub/e/2295" target="_blank" rel="noopener">Mobile Web App HTML5 Stack (webcast)</a> <span class="talk-when">May 2012</span></li>
+                        <li><a href="https://docs.google.com/presentation/d/1xDJ_EZlh3TyolXbb60sankHxZ8pr6GUQXLOcESt1Oxk/edit?hl=en_US" target="_blank" rel="noopener">Chrome &amp; HTML5 at CloudCon</a> <span class="talk-when">Nov 2011</span></li>
+                    </ul>
                 </div>
-
-            </div>
-
-            <div class="row text-center">
-                <div class="col-md-4">
-                    <a href="http://www.slideshare.net/greenido/maximizing-your-roi-on-the-mobile-web" class="tips" title="It's a world that becoming mobile ONLY. So as first step, you should make sure your site are built to 'mobile first'. Second step, Performance: Get content to the user as quickly. Also think about the User Experience: Optimize for the mobile device (Nov 2014)"
-                        target="_blank">
-                        <span class="fa-stack fa-4x">
-                            <i class="fa fa-circle fa-stack-2x text-primary"></i>
-                            <i class="fa fa-money fa-stack-1x fa-inverse"></i>
-                        </span>
-                        <h4 class="service-heading">Maximizing your ROI on the mobile web (Nov 2014)</h4>
-                    </a>
-                    <p class="text-justify">
-                        It's a world that becoming mobile ONLY.
-                        <br> 1) make sure your site are built to 'mobile first'.
-                        <br>2) Performance: Get content to the user as quickly.</p>
-                </div>
-
-                <div class="col-md-4">
-                    <a href="http://greenido.wordpress.com/2014/10/05/web-fundamental-update/" class="tips" title="Here are the slides from a talk I gave at Campus TLV. It is s a summary of web fundamentals is offering developers at the first step of building your first multi screen site"
-                        target="_blank">
-                        <span class="fa-stack fa-4x">
-                            <i class="fa fa-circle fa-stack-2x text-primary"></i>
-                            <i class="fa fa-fire fa-stack-1x fa-inverse"></i>
-                        </span>
-                        <h4 class="service-heading">Web Fundamental Update For Developers (Oct 2014)</h4>
-                    </a>
-                    <p class="text-justify">
-                        Here are the slides from a talk I gave at Campus TLV. It is s a summary of web fundamentals is offering developers at the
-                        first step of building your first multi screen site.
-                    </p>
-
-                </div>
-                <div class="col-md-4">
-                    <a href="http://www.slideshare.net/greenido/google-platform-overview-april-2014" class="tips" title="Google APIs, Services and Platform Update (April 2014)"
-                        target="_blank">
-                        <span class="fa-stack fa-4x">
-                            <i class="fa fa-circle fa-stack-2x text-primary"></i>
-                            <i class="fa fa-gift fa-stack-1x fa-inverse"></i>
-                        </span>
-                        <h4 class="service-heading">Google APIs Update (April 2014)</h4>
-                    </a>
-                    <p class="text-justify">Google APIs, Services and Platform Update. These slides cover the main APIs: Android, Chrome, Cloud,
-                        YouTube, Maps, Google+ and Wallet.</p>
-
-                </div>
-                <div class="col-md-4">
-                    <a href="http://www.slideshare.net/greenido/idos-paris-google-cloud-storage-backup-and-archive" class="tips" title="Covering how to work on migrating, backups and archive your important data to GCS: Copying/Migrating Data, Object Composition and Durable Reduced Availability Storage"
-                        target="_blank">
-                        <span class="fa-stack fa-4x">
-                            <i class="fa fa-circle fa-stack-2x text-primary"></i>
-                            <i class="fa fa-database fa-stack-1x fa-inverse"></i>
-                        </span>
-                        <h4 class="service-heading">Google Cloud Storage backup and archive (Feb 2014)</h4>
-                    </a>
-                    <p class="text-justify">
-                        Covering how to work on migrating, backups and archive your important data to Google Cloud Storage: Copying / Migrating Data,
-                        Object Composition and Durable Reduced Availability Storage.
-                    </p>
-                </div>
-                <div class='row-imgs'>
-                    <div class="col-md-4 col-sm-6 portfolio-item">
-                        <a href="getUserMedia-hello-world.html" class="portfolio-link" target="_blank">
-                            <div class="portfolio-hover">
-                                <div class="portfolio-hover-content">
-                                    <i class="fa fa-plus fa-3x"></i>
-                                </div>
-                            </div>
-                            <img src="img/portfolio/webrtc-pre.png" class="img-responsive" alt="">
-                        </a>
-                        <div class="portfolio-caption">
-                            <h4>WebRTC Example</h4>
-                            <p class="text-muted">A short (and sweet) example to the power of WebRTC</p>
-                        </div>
-                    </div>
-
+                <div class="glass-card" id="codehacking">
+                    <h3 class="talk-group-title">Demos &amp; code</h3>
+                    <ul class="talk-list">
+                        <li><a href="https://greenido.github.io/Web-Workers-Examples-/" target="_blank" rel="noopener">Web Workers examples from my book</a> <span class="talk-when">Mar 2012</span></li>
+                        <li><a href="examples/webWorkers/Example-pi.html">Calculating Pi in a Web Worker</a> <span class="talk-when">Mar 2012</span></li>
+                        <li><a href="examples/webWorkers/highPrime2.html">Finding primes in a Web Worker</a> <span class="talk-when">Nov 2011</span></li>
+                        <li><a href="getUserMedia-hello-world.html">WebRTC camera example</a></li>
+                    </ul>
                 </div>
             </div>
         </div>
+    </section>
 
-        <div class="row">
-            <div class="span4" id="mark-done">
-                <h2>Presentations</h2>
-                <p>
-                    <img src='imgs/tutorials.png' align="left" /> List of Talks from Conferences, Google Developers Days, GTUGs, Meetups and everything in between.
-                </p>
-                <ul>
-
-                    <li>
-                        <a href="CloudEndpoints/CloudEndpointsWebBlogPost.html" target="_blank" class="tips" title="Brad Abrams and I had a great time doing this session: 'HTML5 and App Engine: The Epic Tag Team Take on Modern Web Apps at Scale' at Google I/O 2012.
-               Here is a little walkthrough on ‘how to built it’ from zero to hero in less then 60 minutes.">
-                            Google I/O 2012 - Full Article On HTML5 Modern Web App and Google Cloud Endpoints (July 2012)
-                        </a>
-                    </li>
-
-                    <li>
-                        <a href="http://www.oreillynet.com/pub/e/2295" target="_blank" class="tips" title="Learn what it takes to build modern mobile web apps. In this webcast presented by Ido Green, author of Web Workers, will start with the ideas of 'adaptive apps' and 'offline first'. Next, we'll dive into some of the technologies, including MVC frameworks, templating engines, CSS frameworks, laying out views and multi-touch input. Finally, we'll close off with mobile-specific tips.">Mobile Web App HTML5 Stack - Recorded Webcast (May 2012)</a>
-                    </li>
-                    <span id="more-pre-but">
-                        <a class="btn primary">More Slides &raquo;</a>
-                    </span>
-
-                    <div id="more-pre">
-                        <li>
-                            <a href="http://goo.gl/Rt3LM" target="_blank" class="tips" title="A short presentation on ChromeOS for business and some HTML5. You can also see some content on Chrome web store and why it's great for developers">Chrome & HTML5 - CloudCon (Nov 2011)</a>
-                        </li>
-                        <li>
-                            <a href="http://code.google.com/p/html5wow/" target="_blank">Html5Now Code</a>
-                        </li>
-                </ul>
-
-                <span id="less-pre-but">
-                    <a class="btn primary">Less slides &laquo;</a>
-                </span>
-
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-layout">
+                <div class="footer-copy">
+                    Copyright &copy; Ido-Green.appspot.com 2005 - <span id="current-year">2026</span>
                 </div>
-
-                <div class="span4" id="codehacking">
-                    <h2>Code And Hacking</h2>
-                    <p>
-                        Some demo
-                        <img src="imgs/studio.png" width="70" height="70" alt="studio" align="left" /> projects and real-live web apps. In between, chrome extensions and other HTML5 'prof of concept'
-                        For more checkout
-                        <a href="https://github.com/greenido" _target="blank">my github page</a>
-                    </p>
-                    <h3>Web Workers</h3>
-
-                    <li>
-                        <a href="https://greenido.github.io/Web-Workers-Examples-/" target="_blank" class="tips" title="A full set of examples I've wrote to my Web Workers book. Feel free to fork/download the code">Web Workers on Github (March 2012)</a>
-                    </li>
-                    <li>
-                        <a href="examples/webWorkers/Example-pi.html" target="_blank">Web Workers Pi for 14-3-2012</a>
-                    </li>
-                    <li>
-                        <a href="examples/webWorkers/highPrime2.html" target="_blank">Web Workers Prime (Nov 2011)</a>
-                    </li>
-
-                    <h3>Web Apps</h3>
-                    <li>
-                        <a href="http://www.chromeexperiments.com/" target="_blank">Chrome Experiments</a>
-                    </li>
-                    <li>
-                        <a href="http://everytimezone.com/" target="_blank">Every Time Zone</a>
-                    </li>
-
-                </div>
-                <div class="span4" id="news">
-                    <h2>News</h2>
-
-                    <p>
-                        My book -
-                        <b>Web Workers</b> (June 2012)
-                        <br/>
-
-                        <a href="http://www.amazon.com/gp/product/1449322131/ref=as_li_ss_il?ie=UTF8&tag=mybuwa-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=1449322131">Multithreaded Programs in JavaScript.</a>
-                        <a href="http://www.amazon.com/gp/product/1449322131/ref=as_li_ss_il?ie=UTF8&tag=mybuwa-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=1449322131">
-                            <img style="margin-left: 50px; padding: 10px;" border="0" src="https://greenido.files.wordpress.com/2012/06/screen-shot-2012-06-01-at-9-51-36-am.png?w=120"
-                                alt="Web Workers: Multithreaded Programs in JavaScript. Make your web app run faster." />
-                        </a>
-
-                    </p>
-                    <p>
-                        <img src="imgs/presentation.png" width="65" height="65" alt="studio" align="left" /> Some post I'm writing on my blog, html5rock and other places around the web. I'll also fetch here
-                        all the updates on Chrome, ChromeOS and HTML5 that I'm finding around the block.
-                    </p>
-
+                <div class="footer-socials">
+                    <a href="https://twitter.com/greenido" target="_blank" rel="noopener" class="social-btn" aria-label="Twitter">
+                        <svg width="20" height="20" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                    </a>
+                    <a href="https://github.com/greenido" target="_blank" rel="noopener" class="social-btn" aria-label="GitHub">
+                        <svg width="20" height="20" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+                    </a>
+                    <a href="https://www.linkedin.com/in/greenido" target="_blank" rel="noopener" class="social-btn" aria-label="LinkedIn">
+                        <svg width="20" height="20" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.779-1.75-1.75s.784-1.75 1.75-1.75 1.75.779 1.75 1.75-.784 1.75-1.75 1.75zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                    </a>
                 </div>
             </div>
-            <div class="row">
-                <div class="span4 coolFontBig">
-                    As Oscar Wild put it:
-                    <br/> "Punctuality is the thief of time."
-                    <br/>
-                    <br/>
-
-                    <div style='padding-bottom: 2px; line-height: 0px'>
-                        <img src='imgs/someone-busy-is-running.png' border='0' width='320' height='240' />
-                    </div>
-                    <div style='float: left; padding-top: 0px; padding-bottom: 0px;'>
-                        <p style='font-size: 10px; color: #76838b;'>Source:
-                            <a href='http://pinterest.com/greenido/' target='_blank'>Ido's pinterest.com</a>
-                        </p>
-                    </div>
-
-                </div>
-                <div class="span5" id="clock">
-                    <iframe src="clock.html" border="0" width="390px" height="390px" SCROLLING='no' FRAMEBORDER=0>
-                        <h4>"It takes time to save time"</h4>
-                    </iframe>
-                </div>
-            </div>
-
-            <footer>
-                <div class="row">
-                    <div class="span2 tips coolFontBig" title="It's all yours under a   Creative Commons - Have fun and please let me know when/where you use it so I'll be proud of you">Ido Green 2011-2015</div>
-                    <div class="span1 wooop tips" title="My twitter user @greenido">
-                        <a href="https://twitter.com/#!/greenido" target="_blank">
-                            <img src="imgs/twitter64x64.png" width="64px" height="64px" />
-                        </a>
-                    </div>
-                    <div class="span1 wooop tips" title="Little jump in Colorado">
-                        <a href="http://about.me/greenido" target="_blank">
-                            <img src="imgs/in64x64.png" width="64px" height="64px" />
-                        </a>
-                    </div>
-                    <div class="span1 wooop tips" title="My blog">
-                        <a href="http://greenido.wordpress.com" target="_blank">
-                            <img src="imgs/wordpress64x64.png" width="64px" height="64px">
-                        </a>
-                    </div>
-                    <div class="span3 tips" title="HTML5 Powered with Connectivity / Realtime, CSS3 / Styling, Device Access, Graphics, 3D &amp; Effects, Multimedia, Performance &amp; Integration, Semantics, and Offline &amp; Storage (2012 Feb 15) ">
-                        <a href="http://www.w3.org/html/logo/" target="_blank" class='w3-logo'>
-                            <img src="https://www.w3.org/html/logo/badge/html5-badge-h-connectivity-css3-device-graphics-multimedia-performance-semantics-storage.png"
-                                width="357" height="64" alt="HTML5 Powered with Connectivity / Realtime, CSS3 / Styling, Device Access, Graphics, 3D &amp; Effects, Multimedia, Performance &amp; Integration, Semantics, and Offline &amp; Storage">
-                        </a>
-                    </div>
-                </div>
-            </footer>
-
         </div>
-        <!-- /container -->
+    </footer>
 
-        <script src="//ajax.googleapis.com/ajax/libs/jquery/1.7.2/jquery.min.js"></script>
-        <script>
-            window.jQuery || document.write('<script src="js/libs/jquery-1.7.2.min.js?v=abcd2ba1"><\/script>')
-        </script>
+    <!-- Logic Script -->
+    <script src="js/main.js?v=b7ab1cb1"></script>
+    <script>
+        // Set dynamic current year in footer
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+    </script>
 
-        <script src="js/libs/bootstrap/bootstrap.min.js?v=e25b9ec3"></script>
-
-        <!-- scripts concatenated and minified via ant build script-->
-        <script src="js/libs/jquery.tipTip.minified.js?v=56768681"></script>
-        <script src="js/plugins.js?v=ff0217b7"></script>
-        <script src="js/script.js?v=7e02c8d0"></script>
-
-        <script>
-            var _gaq = [
-                ['_setAccount', 'UA-27750723-1'],
-                ['_trackPageview']
-            ];
-            (function (d, t) {
-                var g = d.createElement(t),
-                    s = d.getElementsByTagName(t)[0];
-                g.src = ('https:' == location.protocol ? '//ssl' : '//www') + '.google-analytics.com/ga.js';
-                s.parentNode.insertBefore(g, s)
-            }(document, 'script'));
-        </script>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-HPYT8KN9LB"></script>
+    <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-HPYT8KN9LB');
+    </script>
+    
 </body>
-
 </html>
